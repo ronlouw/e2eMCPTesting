@@ -1,0 +1,5 @@
+.vscode/.env.mcp.local
+node_modules/
+test-results/
+playwright-report/
+.DS_Store

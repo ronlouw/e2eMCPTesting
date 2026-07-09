@@ -1,0 +1,21 @@
+{
+  "name": "playwright-mcp-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "pw:install": "playwright install",
+    "mcp:playwright": "npx @playwright/mcp@latest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@playwright/test": "^1.61.1",
+    "playwright": "^1.61.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}
